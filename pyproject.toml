@@ -1,0 +1,18 @@
+[project]
+name = "pg-load-tester"
+version = "0.1.0"
+description = "Production-realistic e-commerce backend stress-testing suite"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlmodel",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "httpx",
+    "rich",
+    "faker",
+    "bcrypt",
+    "python-dotenv",
+]

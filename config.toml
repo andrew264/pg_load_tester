@@ -1,0 +1,8 @@
+[database]
+# Connection URL using asyncpg driver with tlinsy_db credentials
+url = "postgresql+asyncpg://postgres:password@localhost:5432/tlinsy"
+
+[test_params]
+workers = 50
+duration = 60
+base_url = "http://localhost:8000"
