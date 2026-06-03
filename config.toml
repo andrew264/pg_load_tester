@@ -1,5 +1,4 @@
 [database]
-# Connection URL using asyncpg driver with tlinsy_db credentials
 url = "postgresql+asyncpg://postgres:password@localhost:5432/tlinsy"
 
 [test_params]

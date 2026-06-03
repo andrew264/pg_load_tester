@@ -20,8 +20,7 @@ Control database connection parameters and default test configurations in the ro
 
 ```toml
 [database]
-# Make sure to specify the credentials corresponding to your PostgreSQL instance
-url = "postgresql+asyncpg://postgres:password@localhost:5432/tlinsy"
+url = "postgresql+asyncpg://postgres:password@localhost:5432/mydb"
 
 [test_params]
 workers = 50
@@ -37,10 +36,10 @@ base_url = "http://localhost:8000"
 Ensure your PostgreSQL container is running:
 ```bash
 # Start your PostgreSQL container
-docker start tlinsy_db
+docker start my-postgres
 
 # Check the port and health of the database container
-docker ps --filter "name=tlinsy_db"
+docker ps --filter "name=my-postgres"
 ```
 
 ### 2. Install Project Dependencies
